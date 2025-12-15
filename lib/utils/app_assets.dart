@@ -1,0 +1,31 @@
+class AppAssets{
+  static const String quranBg ="assets/images/quran_bg.png";
+  static const String hadethBg ="assets/images/hadeth_bg.png";
+  static const String sebhaBg ="assets/images/sebha_bg.png";
+  static const String radioBg ="assets/images/radio_bg.png";
+  static const String timeBg ="assets/images/time_bg.png";
+  static const String iconQuran ="assets/images/icon_quran.png";
+  static const String iconHadeth ="assets/images/icon_hadeth.png";
+  static const String iconRadio ="assets/images/icon_radio.png";
+  static const String iconSebha ="assets/images/icon_sebha.png";
+  static const String iconTime ="assets/images/icon_time.png";
+  static const String imgHeader ="assets/images/img_header.png";
+  static const String iconSearch ="assets/images/icon_search.png";
+  static const String mostRecently ="assets/images/most_recently.png";
+  static const String vector ="assets/images/vector_image.png";
+  static const String detailsBg ="assets/images/details_bg.png";
+  static const String hadethCard  ="assets/images/Hadith Card.png";
+  static const String sebha  ="assets/images/Sebha.png";
+  static const String radiobottom  ="assets/images/radiobottom.png";
+  static const String soundWave  ="assets/images/soundWave 1.png";
+  static const String pause  ="assets/images/pause.png";
+  static const String sound  ="assets/images/sound.png";
+  static const String containertime  ="assets/images/containertime.png";
+  static const String bubble  ="assets/images/comment-bubble-icon 1.png";
+  static const String bell  ="assets/images/bell-icon 1.png";
+  static const String intro1  ="assets/images/intro1.png";
+  static const String intro2  ="assets/images/intro2.png";
+  static const String intro3  ="assets/images/intro3.png";
+  static const String intro4  ="assets/images/intro4.png";
+  static const String intro5  ="assets/images/intro5.png";
+}
